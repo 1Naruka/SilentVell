@@ -1,0 +1,10 @@
+{
+  "silentveil.bypass.on": "Chat unlocked",
+  "silentveil.bypass.off": "Chat locked",
+  "silentveil.book.unknown_author": "Unknown",
+  "silentveil.voice.label": "Voice #%s",
+  "silentveil.voice.ahead": "Player ahead",
+  "silentveil.voice.talking": "Speaking",
+  "silentveil.voice.empty": "No recent voices",
+  "silentveil.voice.header": "Recent (%ss)"
+}

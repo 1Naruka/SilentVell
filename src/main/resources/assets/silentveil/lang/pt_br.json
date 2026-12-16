@@ -1,0 +1,10 @@
+{
+  "silentveil.bypass.on": "Chat liberado",
+  "silentveil.bypass.off": "Chat bloqueado",
+  "silentveil.book.unknown_author": "Desconhecido",
+  "silentveil.voice.label": "Voz #%s",
+  "silentveil.voice.ahead": "Jogador à frente",
+  "silentveil.voice.talking": "Falando",
+  "silentveil.voice.empty": "Sem vozes recentes",
+  "silentveil.voice.header": "Recentes (%ss)"
+}
